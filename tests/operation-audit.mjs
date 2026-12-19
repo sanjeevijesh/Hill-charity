@@ -1,0 +1,133 @@
+import nextEnv from '@next/env';
+import pg from 'pg';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {randomBytes,randomUUID,createHmac,scryptSync} from 'node:crypto';
+import {spawn} from 'node:child_process';
+import assert from 'node:assert/strict';
+import {migrateDatabase} from '../scripts/migrate-db.mjs';
+
+nextEnv.loadEnvConfig(process.cwd());
+const ownerUrl=new URL(readFileSync('.local/database-owner-url','utf8').trim());
+if(ownerUrl.hostname!=='127.0.0.1'||ownerUrl.port!=='55439'||ownerUrl.pathname!=='/hill_charity')throw new Error('Audit requires the isolated local cluster.');
+const originalRuntime=new URL(process.env.DATABASE_URL);const database='hill_audit_'+randomBytes(8).toString('hex');
+const adminUrl=new URL(ownerUrl);adminUrl.pathname='/postgres';const owner=new pg.Client({connectionString:adminUrl.toString()});await owner.connect();
+let server,created=false,pool;const passed=[];
+const check=(name,condition)=>{assert.ok(condition,name);passed.push(name);console.log('PASS',name);};
+const auditPort=Number(process.env.AUDIT_PORT||3003);if(!Number.isInteger(auditPort)||auditPort<1024||auditPort>65535)throw new Error('Choose a valid AUDIT_PORT.');
+const base=`http://127.0.0.1:${auditPort}`;const webhookSecret=randomBytes(32).toString('hex');const username='audit-admin';const password=randomBytes(20).toString('hex');const salt='audit-salt';const passwordHash=`scrypt:${salt}:${scryptSync(password,salt,64).toString('hex')}`;
+async function request(path,body,options={}){return fetch(base+path,{method:options.method||'POST',headers:{Origin:base,'Content-Type':'application/json',...options.headers},body:typeof body==='string'?body:JSON.stringify(body),...options.extra});}
+try {
+  await owner.query(`CREATE DATABASE "${database}"`);created=true;
+  const targetOwner=new URL(ownerUrl);targetOwner.pathname='/'+database;await migrateDatabase(targetOwner.toString());
+  const grant=new pg.Client({connectionString:targetOwner.toString()});await grant.connect();
+  await grant.query('REVOKE CREATE ON SCHEMA public FROM PUBLIC');await grant.query('GRANT USAGE ON SCHEMA public TO hill_app');await grant.query('GRANT SELECT,INSERT,UPDATE,DELETE ON ALL TABLES IN SCHEMA public TO hill_app');await grant.query('REVOKE INSERT,UPDATE,DELETE ON schema_migrations FROM hill_app');await grant.query('GRANT USAGE,SELECT ON ALL SEQUENCES IN SCHEMA public TO hill_app');await grant.end();
+  const targetRuntime=new URL(originalRuntime);targetRuntime.pathname='/'+database;process.env.DATABASE_URL=targetRuntime.toString();
+  const data=await import('../lib/db.ts');pool=await data.db();const {confirmPayment}=await import('../lib/payments.ts');
+  const role=(await pool.query('SELECT current_user AS name,rolsuper,rolcreatedb,rolcreaterole FROM pg_roles WHERE rolname=current_user')).rows[0];
+  check('Runtime has no superuser/database/role administration',role.name==='hill_app'&&!role.rolsuper&&!role.rolcreatedb&&!role.rolcreaterole);
+  await assert.rejects(()=>pool.query('CREATE TABLE forbidden_schema_write(id int)'),e=>e.code==='42501');check('Runtime cannot create tables',true);
+  await assert.rejects(()=>pool.query('UPDATE schema_migrations SET version=99'),e=>e.code==='42501');check('Runtime cannot rewrite migration history',true);
+  const original=await data.getSite();const a=structuredClone(original.site),b=structuredClone(original.site);a.settings.tagline='Audit A';b.settings.tagline='Audit B';
+  const result=await Promise.allSettled([data.saveSite(a,original.version,false),data.saveSite(b,original.version,false)]);
+  check('Concurrent saves permit exactly one writer',result.filter(x=>x.status==='fulfilled').length===1&&result.filter(x=>x.status==='rejected'&&x.reason.message==='CONFLICT').length===1);
+  check('Draft save does not change published data',(await data.getSite()).site.settings.tagline===original.site.settings.tagline);
+  let state=await data.getSite(true);
+  const blue=structuredClone(state.site);blue.settings.theme='blue';
+  await data.saveSite(blue,state.version,false);
+  check('Blue theme persists in draft without changing the public theme',(await data.getSite(true)).site.settings.theme==='blue'&&(await data.getSite()).site.settings.theme===original.site.settings.theme);
+  state=await data.getSite(true);await data.saveSite(state.site,state.version,true);
+  check('Publishing applies blue to the public site',(await data.getSite()).site.settings.theme==='blue');
+  state=await data.getSite(true);await data.saveSite(original.site,state.version,true);
+  check('Warm theme can be restored and published',(await data.getSite()).site.settings.theme===original.site.settings.theme);
+  const insert=async(order,amount=50000)=>{const id=randomUUID();await pool.query('INSERT INTO donations(id,request_key,order_id,amount,donor) VALUES($1,$2,$3,$4,$5)',[id,randomUUID(),order,amount,JSON.stringify({name:'Audit Donor',email:'donor@example.test',phone:'',programme:'General support'})]);return id;};
+  await assert.rejects(()=>insert('order_negative',-1),e=>e.code==='23514');check('Database rejects negative donation amounts',true);
+  const id=await insert('order_audit');await assert.rejects(()=>insert('order_audit'),e=>e.code==='23505');check('Database rejects duplicate provider orders',true);
+  const payment={id:'pay_audit',order_id:'order_audit',amount:50000,currency:'INR',status:'captured',amount_refunded:0};
+  check('Wrong payment amount does not confirm',!await confirmPayment({...payment,amount:100}));check('Wrong currency does not confirm',!await confirmPayment({...payment,currency:'USD'}));check('Authorisation alone does not confirm',!await confirmPayment({...payment,status:'authorized'}));
+  const duplicate=await Promise.all(Array.from({length:12},()=>confirmPayment(payment)));check('Duplicate captured confirmations remain successful',duplicate.every(Boolean));
+  check('Duplicate confirmations queue one acknowledgement',(await pool.query('SELECT count(*)::int AS n FROM mail_outbox WHERE message_key=$1',[`donation:${id}`])).rows[0].n===1);
+  await confirmPayment({...payment,amount_refunded:10000});await confirmPayment(payment);check('Stale capture cannot erase partial refund',(await pool.query('SELECT status FROM donations WHERE id=$1',[id])).rows[0].status==='partially_refunded');
+  await confirmPayment({...payment,status:'refunded',amount_refunded:50000});await confirmPayment(payment);check('Stale capture cannot erase full refund',(await pool.query('SELECT status FROM donations WHERE id=$1',[id])).rows[0].status==='refunded');
+  check('Refund cancels unsent donation acknowledgement',!!(await pool.query('SELECT cancelled_at FROM mail_outbox WHERE message_key=$1',[`donation:${id}`])).rows[0].cancelled_at);
+  const earlyId=await insert('order_refund_first');await confirmPayment({...payment,id:'pay_refund_first',order_id:'order_refund_first',status:'refunded',amount_refunded:50000});await confirmPayment({...payment,id:'pay_refund_first',order_id:'order_refund_first'});check('Refund arriving before capture stays refunded',(await pool.query('SELECT status FROM donations WHERE id=$1',[earlyId])).rows[0].status==='refunded');
+  const oldFetch=globalThis.fetch;const oldApi=process.env.RESEND_API_KEY,oldFrom=process.env.MAIL_FROM;
+  try{
+    process.env.RESEND_API_KEY='local-test-placeholder';process.env.MAIL_FROM='audit@example.test';let sent;
+    globalThis.fetch=async(url,options)=>{sent={url,options};return new Response('{}',{status:200});};const {deliverMail}=await import('../lib/mail-delivery.ts');
+    check('Mail delivery can acknowledge provider acceptance',await deliverMail({to:'a@example.test',subject:'Audit',lines:['<script>unsafe</script>']},'audit-stable-key'));
+    check('Email HTML is escaped and retry key is stable',sent.options.headers['Idempotency-Key']==='audit-stable-key'&&JSON.parse(sent.options.body).html.includes('&lt;script&gt;'));
+    globalThis.fetch=async()=>new Response('{}',{status:503});check('Email provider failures remain retryable',!await deliverMail({to:'a@example.test',subject:'Audit',lines:['Test']},'audit-stable-key'));
+  }finally{globalThis.fetch=oldFetch;if(oldApi===undefined)delete process.env.RESEND_API_KEY;else process.env.RESEND_API_KEY=oldApi;if(oldFrom===undefined)delete process.env.MAIL_FROM;else process.env.MAIL_FROM=oldFrom;}
+  const mfaUsername='audit-mfa-admin',mfaSecret='GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ';
+  let logs='';
+  server=spawn(process.execPath,[resolve('node_modules/next/dist/bin/next'),'start','--hostname','127.0.0.1','--port',String(auditPort)],{env:{...process.env,ADMIN_TOTP_SECRET:'',TRUSTED_CLIENT_IP_HEADER:'x-audit-client-ip',ADMIN_ACCOUNTS_JSON:JSON.stringify([{username,passwordHash},{username:mfaUsername,passwordHash,totpSecret:mfaSecret}]),DATABASE_URL:targetRuntime.toString(),SITE_URL:base,ADMIN_USERNAME:username,ADMIN_PASSWORD_HASH:passwordHash,SESSION_SECRET:randomBytes(48).toString('hex'),COOKIE_SECURE:'false',RAZORPAY_KEY_ID:'rzp_test_localAudit',RAZORPAY_KEY_SECRET:'local-audit-key',RAZORPAY_WEBHOOK_SECRET:webhookSecret,RESEND_API_KEY:'',MAIL_FROM:'',ENQUIRY_TO:'team@example.test'},windowsHide:true,stdio:['ignore','pipe','pipe']});
+  server.stdout.on('data',d=>{logs=(logs+d).slice(-4000);});server.stderr.on('data',d=>{logs=(logs+d).slice(-4000);});
+  let ready=false;for(let i=0;i<80;i++){if(server.exitCode!==null)throw new Error('Audit web server exited.');try{const r=await fetch(base,{signal:AbortSignal.timeout(1500)});if(r.ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,200));}
+  if(!ready)throw new Error('Isolated production server did not become ready. '+logs.replace(/postgres(?:ql)?:\/\/[^\s]+/g,'[redacted database URL]'));
+  check('Isolated production server starts with restricted DB',ready);
+  const html=await fetch(base);const csp=html.headers.get('content-security-policy')||'';const scriptPolicy=csp.split(';').find(s=>s.trim().startsWith('script-src'))||'';check('Production CSP uses a nonce without unsafe script execution',scriptPolicy.includes("'nonce-")&&!scriptPolicy.includes('unsafe-inline')&&!scriptPolicy.includes('unsafe-eval'));
+  const nextHtml=await fetch(base);check('Each page response gets a different script nonce',csp!==nextHtml.headers.get('content-security-policy'));
+  const pageText=await (await fetch(base+'/donate')).text();check('Tamil quotation is server-rendered with language annotation',pageText.includes('அறம் செய விரும்பு')&&pageText.includes('lang="ta"'));
+  check('Malformed login JSON returns 400',(await request('/api/admin/login','{')).status===400);
+  const chunked=new ReadableStream({start(c){c.enqueue(new TextEncoder().encode('x'.repeat(5000)));c.close();}});const tooLarge=await request('/api/admin/login',null,{extra:{body:chunked,duplex:'half'}});check('Chunked oversized login rejected with 413',tooLarge.status===413);
+  check('Malformed verification JSON returns 400',(await request('/api/donations/verify','{')).status===400);
+  check('Malformed enquiry JSON returns 400',(await request('/api/inquiries','{')).status===400);
+  const inquiry={requestKey:randomUUID(),kind:'contact',name:'Isolated Audit',email:'audit@example.test',message:'Isolated database verification message.',consent:true};
+  const [first,second]=await Promise.all([request('/api/inquiries',inquiry),request('/api/inquiries',inquiry)]);const responseA=await first.json(),responseB=await second.json();check('Repeated enquiries return the same receipt',first.ok&&second.ok&&responseA.reference===responseB.reference);
+  check('Repeated enquiry creates one record and one email job',(await pool.query("SELECT count(*)::int AS n FROM inquiries WHERE payload->>'email'='audit@example.test'")).rows[0].n===1&&(await pool.query("SELECT count(*)::int AS n FROM mail_outbox WHERE message_key LIKE 'inquiry:%'")).rows[0].n===1);
+  const webhookId=await insert('order_webhook');const entity={...payment,id:'pay_webhook',order_id:'order_webhook'};
+  const sendEvent=async(eventId,eventBody)=>{const raw=JSON.stringify(eventBody);return request('/api/donations/webhook',raw,{headers:{'x-razorpay-signature':createHmac('sha256',webhookSecret).update(raw).digest('hex'),'x-razorpay-event-id':eventId}});};
+  const event={event:'payment.captured',payload:{payment:{entity}}};const responses=await Promise.all(Array.from({length:8},()=>sendEvent('audit-capture',event)));check('Duplicate signed webhooks all return success',responses.every(r=>r.ok));
+  check('Webhook event and payment are committed once',(await pool.query("SELECT count(*)::int AS n FROM payment_events WHERE event_id='audit-capture'")).rows[0].n===1&&(await pool.query('SELECT status FROM donations WHERE id=$1',[webhookId])).rows[0].status==='paid');
+  check('Webhook queues one acknowledgement without sending email',(await pool.query('SELECT count(*)::int AS n FROM mail_outbox WHERE message_key=$1',[`donation:${webhookId}`])).rows[0].n===1);
+  check('Malformed signed provider payload returns 400',(await sendEvent('audit-malformed',{event:'payment.captured',payload:{payment:{entity:{id:'bad'}}}})).status===400);
+  check('Forged webhook signature rejected',(await request('/api/donations/webhook',event,{headers:{'x-razorpay-signature':'0'.repeat(64)}})).status===400);
+  const reuseId=await insert('order_reuse');const reuseKey=randomUUID();await pool.query('UPDATE donations SET request_key=$1 WHERE id=$2',[reuseKey,reuseId]);
+  const retry=await request('/api/donations/order',{requestKey:reuseKey,amount:50000,name:'Audit Donor',email:'donor@example.test',phone:'',programme:'General support',consent:true});check('Retry reuses the existing unpaid order without provider calls',retry.ok&&(await retry.json()).orderId==='order_reuse');
+  await confirmPayment({...payment,id:'pay_reuse',order_id:'order_reuse'});
+  check('A paid donation request cannot create another charge',(await request('/api/donations/order',{requestKey:reuseKey,amount:50000,name:'Audit Donor',email:'donor@example.test',phone:'',programme:'General support',consent:true})).status===409);
+  const conflictId=await insert('order_conflict');const collision=await sendEvent('audit-collision',{event:'payment.captured',payload:{payment:{entity:{...payment,id:'pay_audit',order_id:'order_conflict'}}}});check('Payment uniqueness failure rolls back webhook transaction',collision.status===500&&(await pool.query("SELECT count(*)::int AS n FROM payment_events WHERE event_id='audit-collision'")).rows[0].n===0&&(await pool.query('SELECT status FROM donations WHERE id=$1',[conflictId])).rows[0].status==='created');
+  const proof={razorpay_order_id:'order_webhook',razorpay_payment_id:'pay_webhook',razorpay_signature:createHmac('sha256','local-audit-key').update('order_webhook|pay_webhook').digest('hex')};
+  await pool.query("UPDATE donations SET donor=donor || $1::jsonb WHERE id=$2",[JSON.stringify({paymentMode:'test'}),webhookId]);
+  check('Anonymous donation ID cannot download a receipt',(await request('/api/donations/receipt',{donationId:webhookId})).status===401);
+  check('Forged receipt signature is rejected',(await request('/api/donations/receipt',{...proof,razorpay_signature:'0'.repeat(64)})).status===403);
+  const receipt=await request('/api/donations/receipt',proof);const pdf=Buffer.from(await receipt.arrayBuffer());
+  check('Confirmed donor proof downloads a private branded PDF',receipt.ok&&receipt.headers.get('content-type')==='application/pdf'&&receipt.headers.get('cache-control').includes('no-store')&&pdf.subarray(0,5).toString()==='%PDF-');
+  await pool.query("UPDATE donations SET donor=donor || $1::jsonb WHERE id=$2",[JSON.stringify({name:'Audit 🌍'}),webhookId]);
+  check('Unsupported receipt text returns a clear error without changing payment state',(await request('/api/donations/receipt',proof)).status===422&&(await pool.query('SELECT status FROM donations WHERE id=$1',[webhookId])).rows[0].status==='paid');
+  await pool.query("UPDATE donations SET donor=donor || $1::jsonb WHERE id=$2",[JSON.stringify({name:'Audit Donor'}),webhookId]);
+  mkdirSync('tmp/pdfs',{recursive:true});writeFileSync('tmp/pdfs/receipt-audit.pdf',pdf);
+  const refundedProof={razorpay_order_id:'order_audit',razorpay_payment_id:'pay_audit',razorpay_signature:createHmac('sha256','local-audit-key').update('order_audit|pay_audit').digest('hex')};
+  check('Refunded donation cannot produce a paid receipt',(await request('/api/donations/receipt',refundedProof)).status===409);
+  check('Receipt proof cannot be reused for another order',(await request('/api/donations/receipt',{...proof,razorpay_order_id:'order_otherReceipt'})).status===403);
+  const pendingReceiptId=await insert('order_pendingReceipt');await pool.query('UPDATE donations SET payment_id=$1 WHERE id=$2',['pay_pendingReceipt',pendingReceiptId]);
+  const pendingProof={razorpay_order_id:'order_pendingReceipt',razorpay_payment_id:'pay_pendingReceipt',razorpay_signature:createHmac('sha256','local-audit-key').update('order_pendingReceipt|pay_pendingReceipt').digest('hex')};
+  check('Unconfirmed donation cannot produce a paid receipt',(await request('/api/donations/receipt',pendingProof)).status===409);
+
+  const login=await request('/api/admin/login',{username,password});check('Audit administrator can log in',login.ok);const cookie=login.headers.get('set-cookie').split(';')[0];
+  check('Authenticated admin can download a confirmed donation receipt',(await request('/api/donations/receipt',{donationId:webhookId},{headers:{Cookie:cookie}})).ok);
+  check('Admin data is explicitly non-cacheable',(await fetch(base+'/api/admin/content',{headers:{Cookie:cookie}})).headers.get('cache-control').includes('no-store'));
+  check('Invalid enquiry status returns 400',(await request('/api/admin/inquiries','{',{method:'PATCH',headers:{Cookie:cookie}})).status===400);
+  for(let i=0;i<13;i++)await request('/api/admin/login',{username:'invalid-audit-user',password:'wrong'});
+  check('One invalid username cannot exhaust real admin login bucket',(await request('/api/admin/login',{username,password})).ok);
+  const limits=(await pool.query("SELECT count(*)::int AS n FROM rate_limits WHERE key LIKE 'admin-login:%'")).rows[0].n;check('Login throttles are persisted in database',limits>=2);
+  const repeat=await request('/api/inquiries',inquiry);check('Idempotent enquiry retry does not create another record',repeat.ok&&(await repeat.json()).reference===responseA.reference);
+  check('A changed enquiry cannot silently reuse an earlier request',(await request('/api/inquiries',{...inquiry,phone:'12345'})).status===409);
+  await pool.query("INSERT INTO inquiries(id,kind,payload) SELECT gen_random_uuid(),'contact',$1::jsonb FROM generate_series(1,205)",[JSON.stringify({name:'Pagination audit',email:'page@example.test',message:'Isolated test data.'})]);
+  const firstPage=await fetch(base+'/api/admin/inquiries',{headers:{Cookie:cookie}});const firstData=await firstPage.json();check('Private inbox pagination exposes earlier records',firstData.inquiries.length===100&&firstData.nextOffset===100);
+  const lastPage=await fetch(base+'/api/admin/inquiries?offset=200',{headers:{Cookie:cookie}});const lastData=await lastPage.json();check('Private inbox pagination reaches the final records',lastData.inquiries.length===6&&lastData.nextOffset===null);
+  const {checkSecurityHardening}=await import('./security-hardening-integration.mjs');
+  await checkSecurityHardening({pool,base,request,check,username,password,webhookId,mfaUsername,mfaSecret});
+  if(process.env.SECURITY_BROWSER_QA==='1'){const {checkAdminSecurityBrowser}=await import('./admin-security-browser.mjs');await checkAdminSecurityBrowser({base,username,password,passwordHash,mfaUsername,mfaSecret,check});}
+  const {checkDonationReportFlow}=await import('./reports-payment-flow.mjs');
+  await checkDonationReportFlow({pool,base,cookie,sendEvent,check});
+  const requests=await Promise.all(Array.from({length:20},async()=>{const t=performance.now();const r=await fetch(base+'/causes');await r.text();return {ok:r.ok,ms:performance.now()-t};}));check('Twenty concurrent public requests complete successfully',requests.every(r=>r.ok));
+  const p95=requests.map(r=>r.ms).sort((a,b)=>a-b)[Math.ceil(requests.length*.95)-1];
+  mkdirSync('tmp',{recursive:true});writeFileSync('tmp/operation-audit.json',JSON.stringify({isolatedDatabase:true,passed,externalProviderCalls:0,localConcurrency:{requests:20,p95ms:Math.round(p95)}},null,2));console.log(`Operation audit passed: ${passed.length} checks; no live provider calls. Local concurrent-request p95: ${Math.round(p95)} ms.`);
+} finally {
+  if(server&&server.exitCode===null){server.kill();await Promise.race([new Promise(r=>server.once('exit',r)),new Promise(r=>setTimeout(r,3000))]);}
+  if(pool)await pool.end();
+  if(created&&/^hill_audit_[a-f0-9]{16}$/.test(database)){await owner.query('SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname=$1 AND pid<>pg_backend_pid()',[database]);await owner.query(`DROP DATABASE "${database}"`);}
+  await owner.end();
+}

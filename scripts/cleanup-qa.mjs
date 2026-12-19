@@ -1,0 +1,10 @@
+import {databaseConnection} from '../lib/database-config.ts';
+import nextEnv from '@next/env';
+import pg from 'pg';
+nextEnv.loadEnvConfig(process.cwd());
+const url=new URL(process.env.DATABASE_URL);
+if(url.hostname!=='127.0.0.1'||url.port!=='55439'||url.pathname!=='/hill_charity')throw new Error('QA cleanup is restricted to this project’s isolated local database.');
+const c=new pg.Client({...databaseConnection(process.env.DATABASE_URL,process.env.DATABASE_SSL_CA)});await c.connect();
+const r=await c.query("DELETE FROM inquiries WHERE payload->>'name'='Local QA Visitor' AND payload->>'email' ~ '^qa-[a-f0-9]{32}@example.test$' AND payload->>'message'='Local verification message. This is a QA record.'");
+if(process.argv.includes('--reset-local-login-rate'))await c.query("DELETE FROM rate_limits WHERE key='admin-login' OR key LIKE 'admin-login:%'");
+console.log(`Removed ${r.rowCount} local QA enquiry records.`);await c.end();

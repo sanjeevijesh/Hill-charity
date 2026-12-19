@@ -1,0 +1,12 @@
+import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {randomBytes} from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const fixture=resolve('.local','setup-audit-'+randomBytes(6).toString('hex'));mkdirSync(fixture,{recursive:true});
+const text='DATABASE_URL=postgresql://external.example.test:5432/charity\nADMIN_USERNAME=existing-user\nADMIN_PASSWORD_HASH=existing-private-hash\nSESSION_SECRET=existing-session-secret-that-must-not-change\nSITE_URL=https://charity.example.test\nCOOKIE_SECURE=true\nS3_SECRET_ACCESS_KEY="sample#quoted$literal"\n';
+writeFileSync(resolve(fixture,'.env.local'),text);
+const result=spawnSync(process.execPath,[resolve('scripts/setup-local.mjs')],{cwd:fixture,encoding:'utf8',windowsHide:true});
+assert.equal(result.status,0,'External setup must exit cleanly without connecting/provisioning.');
+assert.equal(readFileSync(resolve(fixture,'.env.local'),'utf8'),text,'Existing external URL and quoted secrets must be preserved byte for byte.');
+console.log('PASS External database configuration and quoted secrets remain byte-for-byte unchanged.');

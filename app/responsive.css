@@ -1,0 +1,61 @@
+/* Shared constraints also apply inside the administrator's narrow preview. */
+.site-view :is(.inner-hero-grid, .split-grid, .donation-grid, .contact-grid, .form-grid, .footer-overview, .footer-actions) > * { min-width: 0; }
+.site-view :is(h1, h2, h3, .contact-details, .resource-links, .form-notice, .donation-confirmation) { overflow-wrap: anywhere; }
+.site-view :is(input, select, textarea) { min-width: 0; max-width: 100%; }
+.site-view .contact-details > div > * { min-width: 0; }
+.site-view .brand { min-width: 0; }
+.site-view .brand img { max-width: 100%; }
+.site-view .mobile-toggle { flex-shrink: 0; min-width: 44px; min-height: 44px; }
+.site-view .map-header-tabs { flex-wrap: wrap; }
+.site-view .map-tab { min-height: 44px; }
+.site-view .map-footer-bar { flex-wrap: wrap; }
+.site-view .map-footer-label { white-space: normal; }
+.site-view .banner-controls { max-width: 100%; }
+.site-view .banner-dots { min-width: 0; overflow-x: auto; }
+.site-view .banner-dots button { flex-shrink: 0; }
+.site-view .banner-controls > button { flex-shrink: 0; min-width: 44px; min-height: 44px; }
+.site-view .banner-count { flex-shrink: 0; white-space: nowrap; }
+.alumni-track-container:focus-within .alumni-track { animation-play-state: paused; }
+.alumni-card:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.site-view .alumni-role { color: #b9dbff; }
+.site-view .alumni-story-text { color: #e2eef9; }
+
+@container public-site (max-width: 950px) {
+  .site-view :is(.donation-grid, .contact-grid) { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .site-view .programme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-view .main-nav.open { max-height: calc(100dvh - 124px); overscroll-behavior: contain; }
+  .site-view :is(input, select, textarea) { font-size: 16px; }
+}
+
+@container public-site (max-width: 700px) {
+  .site-view :is(.split-grid, .section-split.reverse .split-grid, .inner-hero-grid, .section-heading, .sponsorship-grid, .form-grid, .programme-grid) { grid-template-columns: minmax(0, 1fr); }
+  .site-view .form-grid { gap: 0; }
+  .site-view .inner-hero h1 { font-size: clamp(32px, 9cqw, 44px); }
+  .site-view h2 { font-size: clamp(28px, 8cqw, 36px); }
+  .site-view .inner-hero-grid { gap: 25px; min-height: 0; }
+  .site-view .inner-hero-grid > .photo { height: clamp(200px, 62cqw, 300px); }
+  .site-view .section-split.reverse .split-visual { order: 0; }
+  .site-view .split-visual { height: clamp(240px, 80cqw, 340px); }
+  .site-view .form-card { padding: 24px 18px; }
+  .site-view .home-banner { min-height: 0; padding-top: 0; }
+  .site-view .banner-content { min-height: 580px; padding: 64px 0 100px; gap: 28px; }
+  .site-view .banner-play { position: static; min-width: 0; align-self: flex-start; }
+  .site-view .banner-shade { background: linear-gradient(90deg, #101820b3, #10182066), linear-gradient(0deg, #10182066, transparent 45%); }
+  .site-view .banner-secondary { min-height: 44px; }
+  .site-view .footer-identity .brand img { width: min(285px, 100%); }
+  .site-view .footer-navigation { gap: 24px 16px; }
+  .site-view .footer-navigation a { min-height: 32px; margin-bottom: 6px; }
+  .site-view .gallery-button, .site-view .home-gallery .gallery-button { height: auto; aspect-ratio: 1; }
+  .site-view .donation-notice { bottom: max(12px, env(safe-area-inset-bottom)); left: 12px; overflow-wrap: anywhere; }
+  .site-view .back-to-top { bottom: max(12px, env(safe-area-inset-bottom)); }
+}
+
+/* Touch and reduced-motion visitors can read and swipe each story without hover. */
+@media (hover: none), (prefers-reduced-motion: reduce), (max-width: 768px) {
+  .alumni-carousel-wrapper::before, .alumni-carousel-wrapper::after { display: none; }
+  .alumni-track-container .alumni-track { animation: none; transform: none; width: 100%; overflow-x: auto; padding: 5px 20px 24px; scroll-snap-type: x proximity; align-items: stretch; }
+  .alumni-card[data-repeat] { display: none; }
+  .alumni-track .alumni-card, .alumni-track .alumni-card.is-focused, .alumni-track .alumni-card.is-dimmed { width: min(310px, calc(100vw - 60px)); height: auto; min-height: 390px; border-radius: 20px; filter: none; opacity: 1; transform: none; scroll-snap-align: center; }
+  .alumni-card .alumni-card-content { min-width: 0; opacity: 1; transform: none; padding: 24px 20px; overflow-wrap: anywhere; }
+  .alumni-card .alumni-card-overlay { opacity: 1; background: linear-gradient(180deg, #0a192d00, #0a192de6 55%, #0a192d); }
+}

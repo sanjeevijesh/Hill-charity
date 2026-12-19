@@ -1,0 +1,2734 @@
+{
+  "settings": {
+    "name": "Hill Charity",
+    "legalName": "Hill Organisation for People’s Education",
+    "tagline": "A community of care. A future of hope.",
+    "logo": "/media/legacy/img-logo-logo.png",
+    "email": "hillorganization85@gmail.com",
+    "phones": [
+      "+91 9944704699",
+      "+91 9952020878"
+    ],
+    "address": "42N, Bryant Nagar 1st Street (East), Thoothukudi - 628008, Tamil Nadu, South India.",
+    "regionalAddress": "11/62, Perumalpuram 5th Street, Tirunelveli - 628008, Tamil Nadu, South India.",
+    "registration": "344/85",
+    "packages": [
+      {
+        "id": "memorial",
+        "name": "Memorial Donation",
+        "type": "Loving Tribute",
+        "description": "Honor departed loved ones with a blessing of meals, education, and elder care.",
+        "amount": 500000,
+        "active": true
+      },
+      {
+        "id": "birthday",
+        "name": "Birthday Celebration",
+        "type": "Celebration & Joy",
+        "description": "Celebrate special birthdays with resident children and elders with treats & gifts.",
+        "amount": 300000,
+        "active": true
+      },
+      {
+        "id": "prayer",
+        "name": "Prayer Donation",
+        "type": "Blessings & Peace",
+        "description": "Offer heartfelt prayers of gratitude, healing, protection, and family wellness.",
+        "amount": 150000,
+        "active": true
+      },
+      {
+        "id": "christmas-appeal",
+        "name": "Christmas gifts and meals",
+        "type": "Christmas Appeal",
+        "description": "Help provide new clothes, sweets and a Christmas meal for children and elders.",
+        "amount": 250000,
+        "active": true
+      },
+      {
+        "id": "festival",
+        "name": "Festival Donation",
+        "type": "Festive Joy",
+        "description": "Bring festive cheer for Pongal, Christmas and New Year with sweets and clothes.",
+        "amount": 250000,
+        "active": true
+      },
+      {
+        "id": "full-child-care",
+        "name": "Full Children Take Caring",
+        "type": "Comprehensive Care",
+        "description": "Provide complete 24/7 residential shelter, food, clothing, education, and healthcare for a child.",
+        "amount": 1200000,
+        "active": true
+      },
+      {
+        "id": "education",
+        "name": "Education Donation",
+        "type": "Education & Future",
+        "description": "Support school fees, notebooks, stationery, uniforms, and evening tutoring for bright students.",
+        "amount": 400000,
+        "active": true
+      },
+      {
+        "id": "welfare",
+        "name": "Welfare Donation",
+        "type": "Community Relief",
+        "description": "Support elderly residents, women in need, and emergency community relief.",
+        "amount": 200000,
+        "active": true
+      },
+      {
+        "id": "health-support",
+        "name": "Health Support",
+        "type": "Medical & Healthcare Aid",
+        "description": "Cover doctor checkups, prescription medicines, emergency healthcare, and nutritional care.",
+        "amount": 350000,
+        "active": true
+      },
+      {
+        "id": "one-day-lunch",
+        "name": "For One Day Lunch",
+        "type": "Daily Midday Feast",
+        "description": "Sponsor a wholesome midday lunch for all resident children and elders for an entire day.",
+        "amount": 500000,
+        "active": true
+      }
+    ],
+    "footerText": "Supporting children, women, and elderly residents in Tuticorin through education, shelter, and everyday care.",
+    "donateLabel": "Donate now",
+    "volunteerLabel": "Become a volunteer",
+    "homePrimaryLabel": "Make a difference",
+    "homePrimaryHref": "/donate",
+    "homeSecondaryLabel": "Discover our work",
+    "homeSecondaryHref": "/causes",
+    "programmeLabel": "Explore programme",
+    "supportTitle": "Good things begin\nwith people like you.",
+    "supportText": "Give a little time. Share a little kindness. Help us create a more caring community.",
+    "social": [
+      {
+        "label": "WhatsApp",
+        "href": "https://www.wasap.my/919944704699"
+      }
+    ],
+    "navigation": [
+      {
+        "label": "About us",
+        "href": "/charitable-trust-in-tuticorin",
+        "children": [
+          {
+            "label": "Our story",
+            "href": "/charitable-trust-in-tuticorin"
+          },
+          {
+            "label": "Annual reports",
+            "href": "/annual"
+          }
+        ]
+      },
+      {
+        "label": "Our work",
+        "href": "/causes",
+        "children": [
+          {
+            "label": "Women Empowerment",
+            "href": "/women"
+          },
+          {
+            "label": "Child Development Centres",
+            "href": "/child"
+          },
+          {
+            "label": "Children’s Home",
+            "href": "/abandoned"
+          },
+          {
+            "label": "Home for the Aged",
+            "href": "/aged"
+          },
+          {
+            "label": "Awareness Programmes",
+            "href": "/awareness"
+          },
+          {
+            "label": "Disaster Relief",
+            "href": "/disaster"
+          },
+          {
+            "label": "Feed the Hungry",
+            "href": "/feed"
+          }
+        ]
+      },
+      {
+        "label": "Impact",
+        "href": "/impact",
+        "children": [
+          {
+            "label": "Overview",
+            "href": "/impact"
+          },
+          {
+            "label": "Alumni stories",
+            "href": "/alumni"
+          }
+        ]
+      },
+      {
+        "label": "Updates",
+        "href": "/events",
+        "children": [
+          {
+            "label": "Events",
+            "href": "/events"
+          },
+          {
+            "label": "Gallery",
+            "href": "/gallery"
+          },
+          {
+            "label": "Newsletters",
+            "href": "/news"
+          },
+          {
+            "label": "Press & media",
+            "href": "/press"
+          }
+        ]
+      },
+      {
+        "label": "Get involved",
+        "href": "/volunteer",
+        "children": [
+          {
+            "label": "Volunteer",
+            "href": "/volunteer"
+          },
+          {
+            "label": "Individual support",
+            "href": "/individual"
+          },
+          {
+            "label": "Corporate partnership",
+            "href": "/corporate"
+          }
+        ]
+      },
+      {
+        "label": "Contact",
+        "href": "/contact",
+        "children": []
+      }
+    ],
+    "alumni": [
+      {
+        "id": "anitha-murugan",
+        "name": "Anitha Murugan",
+        "role": "Staff Nurse, Government Medical College Hospital",
+        "achievement": "Raised in Hill Charity’s children’s home and supported through four years of BSc Nursing in Tirunelveli. Today she cares for patients in neonatal care and mentors younger students.",
+        "year": "Class of 2017",
+        "image": "/media/legacy/img-gallery-g18.jpg",
+        "imageAlt": "Anitha Murugan"
+      },
+      {
+        "id": "karthik-rajan",
+        "name": "Karthik Rajan",
+        "role": "Software Engineer, Chennai",
+        "achievement": "Completed his B.Tech in Information Technology with scholarship aid and evening study circles at the Thoothukudi centre. Now working in enterprise application software.",
+        "year": "Class of 2019",
+        "image": "/media/legacy/img-gallery-g14.jpg",
+        "imageAlt": "Karthik Rajan"
+      },
+      {
+        "id": "priya-selvakumar",
+        "name": "Priya Selvakumar",
+        "role": "Secondary School Teacher, Thoothukudi",
+        "achievement": "Joined Hill Charity’s study centre as a primary school student, completed her B.Ed in Mathematics, and now teaches at a local government-aided school in Thoothukudi.",
+        "year": "Class of 2016",
+        "image": "/media/legacy/img-gallery-g22.jpg",
+        "imageAlt": "Priya Selvakumar"
+      },
+      {
+        "id": "muthukumar-arumugam",
+        "name": "Muthukumar Arumugam",
+        "role": "Mechanical Design Technician, Coimbatore",
+        "achievement": "Completed a three-year diploma in Mechanical Engineering with sponsorship aid. Currently working in precision automotive manufacturing and mentoring apprentice trainees.",
+        "year": "Class of 2020",
+        "image": "/media/legacy/img-gallery-g9.jpg",
+        "imageAlt": "Muthukumar Arumugam"
+      },
+      {
+        "id": "meena-dharmaraj",
+        "name": "Meena Dharmaraj",
+        "role": "Bank Operations Assistant, Madurai",
+        "achievement": "Graduated with B.Com from Manonmaniam Sundaranar University while residing at the student hostel. Now managing branch accounting and customer banking operations.",
+        "year": "Class of 2018",
+        "image": "/media/legacy/img-gallery-g6.jpg",
+        "imageAlt": "Meena Dharmaraj"
+      },
+      {
+        "id": "suresh-pandian",
+        "name": "Suresh Pandian",
+        "role": "Quality Assurance Associate, Sriperumbudur",
+        "achievement": "Supported through higher secondary and an electrical engineering diploma. Today working in automotive electronics assembly and supporting his family.",
+        "year": "Class of 2021",
+        "image": "/media/legacy/img-gallery-g3.jpg",
+        "imageAlt": "Suresh Pandian"
+      }
+    ],
+    "theme": "blue"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Hill Charity",
+      "navLabel": "Hill Charity",
+      "kind": "home",
+      "description": "Supporting children, women, and elderly people with food, shelter, education, and care in Tamil Nadu.",
+      "heroTitle": "A little care.\nA lifetime of change.",
+      "heroSummary": "Supporting children, women, and elderly people with food, shelter, education, and care in Tamil Nadu.",
+      "heroImage": "/media/legacy/img-img-slider2.png",
+      "heroAlt": "Children receiving educational supplies through Hill Charity",
+      "eyebrow": "TOGETHER, WE CAN MAKE A DIFFERENCE",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/",
+      "sections": [
+        {
+          "id": "highlights",
+          "type": "highlights",
+          "eyebrow": "",
+          "title": "",
+          "text": "Supporting lives since 2014\nRooted in Thoothukudi\nSeven areas of care",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "home-story",
+          "type": "split",
+          "eyebrow": "OUR STORY",
+          "title": "Everyone deserves\na place to belong.",
+          "text": "Hill Organisation for People’s Education was created by Mrs. Brinah Prabhakaran and Mr. Prem Prabhakaran with a vision to support children and women across Tamil Nadu.\n\nIn 2014, they began a children’s home and a home for elderly women in Tuticorin, bringing food, shelter, education, medical care, and affection into everyday life.",
+          "image": "/media/legacy/img-img-home.png",
+          "imageAlt": "Hill Charity educational support programme",
+          "buttonLabel": "Meet Hill Charity",
+          "buttonHref": "/charitable-trust-in-tuticorin",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "programmes",
+          "type": "programmes",
+          "eyebrow": "WHAT WE DO",
+          "title": "Small acts. Meaningful change.",
+          "text": "From a safe place to call home to the opportunity to learn, our work begins with people.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "elder-care",
+          "type": "split",
+          "eyebrow": "A HOME, A FAMILY",
+          "title": "Care has no age.\nNeither does hope.",
+          "text": "Our Home for the Aged in Tuticorin cares for elderly women who have been left without family support or shelter. Residents are given daily meals, clean clothing, medical care, and a warm, respectful place to live.",
+          "image": "/media/legacy/img-img-slider8.jpg",
+          "imageAlt": "Elderly women and Hill Charity carers together outdoors",
+          "buttonLabel": "Our home for the aged",
+          "buttonHref": "/aged",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "home-donation",
+          "type": "donation",
+          "eyebrow": "",
+          "title": "A kinder tomorrow\nstarts with you.",
+          "text": "Your support helps us care for abandoned girl children, elderly women, and families in need across Tuticorin and Tirunelveli.\n\nDonations go directly toward daily meals, school and college education, shelter, and medical care.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "home-gallery",
+          "type": "gallery",
+          "eyebrow": "",
+          "title": "Every photograph, a connection.",
+          "text": "A closer look at life, learning, and community at Hill Charity.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "Explore our gallery",
+          "buttonHref": "/gallery",
+          "images": [
+            {
+              "src": "/media/legacy/img-gallery-g13.jpg",
+              "alt": "Children together at a Hill Charity celebration",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g2.jpg",
+              "alt": "Community care for elderly women",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g36.jpg",
+              "alt": "Children and Hill Charity carers together",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g18.jpg",
+              "alt": "Children in their school uniforms",
+              "caption": ""
+            }
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/abandoned",
+      "title": "Children’s Home",
+      "navLabel": "Children’s Home",
+      "kind": "programme",
+      "description": "A caring home, education, and everyday support for abandoned girl children.",
+      "heroTitle": "Children’s Home",
+      "heroSummary": "A caring home, education, and everyday support for abandoned girl children.",
+      "heroImage": "/media/legacy/img-img-cause3.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/abandoned",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "Hope Children Home is a safe home away from home in Tuticorin for girl children who are abandoned or left without family support. Children are cared for like family with nutritious food, shelter, sports training, and medical care.\n\nEvery girl is sent to school and college, given uniforms, books, and transport, and encouraged to take part in sports and cultural activities.",
+          "image": "/media/legacy/img-img-cause3.png",
+          "imageAlt": "Children’s Home",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=abandoned",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/aged",
+      "title": "Home for the Aged",
+      "navLabel": "Home for the Aged",
+      "kind": "programme",
+      "description": "Shelter, companionship, and care for elderly women who need a home.",
+      "heroTitle": "Home for the Aged",
+      "heroSummary": "Shelter, companionship, and care for elderly women who need a home.",
+      "heroImage": "/media/legacy/img-img-cause4.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/aged",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "Elderly women who are abandoned or left homeless on the streets are welcomed into our Home for the Aged in Tuticorin. Our aim is to feed, shelter, clothe, counsel, and provide regular medical care.\n\nResidents receive freshly prepared meals, clothing, medicines, and personal attention so they can live safely and peacefully.",
+          "image": "/media/legacy/img-img-cause4.png",
+          "imageAlt": "Home for the Aged",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=aged",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/annual",
+      "title": "Annual Reports",
+      "navLabel": "Annual Reports",
+      "kind": "page",
+      "description": "Read Hill Charity annual reports detailing transparent financial stewardship, program impact, donor contributions, and audited statements in Tamil Nadu.",
+      "heroTitle": "Annual Reports",
+      "heroSummary": "Learn more about our work and the people we support.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/annual",
+      "sections": [
+        {
+          "id": "resources",
+          "type": "reports",
+          "eyebrow": "",
+          "title": "Get in touch",
+          "text": "Contact our team for annual reports and organisational information.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "Contact our team",
+          "buttonHref": "/contact",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/awareness",
+      "title": "Awareness Programmes",
+      "navLabel": "Awareness Programmes",
+      "kind": "programme",
+      "description": "Community awareness on education, wellbeing, and the rights of women and children.",
+      "heroTitle": "Awareness Programmes",
+      "heroSummary": "Community awareness on education, wellbeing, and the rights of women and children.",
+      "heroImage": "/media/legacy/img-img-cause5.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/awareness",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "We conduct awareness programmes in schools, colleges, and rural villages across Tamil Nadu on girl child education, child protection, preventing child marriage, HIV awareness, and women's physical and mental health.\n\nThese sessions help students, parents, and local communities learn about health, education, and the safety of women and children.",
+          "image": "/media/legacy/img-img-cause5.png",
+          "imageAlt": "Awareness Programmes",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=awareness",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/best-ngo-in-tuticorin",
+      "title": "Best NGO in Tuticorin",
+      "navLabel": "Best NGO in Tuticorin",
+      "kind": "page",
+      "description": "Hill Charity is a dedicated NGO in Tuticorin providing child residential care, elderly shelter, rural education, and disaster relief across Tamil Nadu.",
+      "heroTitle": "Best NGO in Tuticorin",
+      "heroSummary": "Shelter, education, and care for women, children, and elders in Tuticorin.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/best-ngo-in-tuticorin",
+      "sections": [
+        {
+          "id": "story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "A community built on care",
+          "text": "Hill Organisation for People's Education (Hill Charity), also known in Tuticorin as Nesakarangal Charitable Trust, works with the motto \"Sprout, Blossom and Yield\" for the upliftment of women, children, and elderly residents in southern Tamil Nadu.\n\nOur children not only study in school and college, they also take part in sports, arts, and skill training. We believe education has the power to change a child's life, a family, and a whole generation.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Hill Charity founders and community",
+          "buttonLabel": "Explore our work",
+          "buttonHref": "/causes",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/causes",
+      "title": "Our Work",
+      "navLabel": "Our Work",
+      "kind": "page",
+      "description": "Explore Hill Charity welfare programmes: shelter for abandoned girls, elder care, rural child evening tuition, women empowerment, and disaster relief.",
+      "heroTitle": "Our Work",
+      "heroSummary": "Seven areas of care. One shared purpose: a more hopeful future.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/causes",
+      "sections": [
+        {
+          "id": "programmes",
+          "type": "programmes",
+          "eyebrow": "",
+          "title": "Our programmes",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/charitable-trust-in-tuticorin",
+      "title": "Our Story",
+      "navLabel": "Our Story",
+      "kind": "page",
+      "description": "Discover the story of Hill Charity, an established charitable trust in Tuticorin dedicated to child welfare, education, and elder support since 2008.",
+      "heroTitle": "Our Story",
+      "heroSummary": "Shelter, education, and care for women, children, and elders in Tuticorin.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/charitable-trust-in-tuticorin",
+      "sections": [
+        {
+          "id": "story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "A community built on care",
+          "text": "Hill Organisation for People's Education (Hill Charity) was started by Mrs. Brinah Prabhakaran and Mr. Prem Prabhakaran to support poor, orphaned, and abandoned children and women across Tamil Nadu.\n\nIn 2014, they began running a children's home and a home for elderly women in Tuticorin, providing food, shelter, schooling, and medical care with love and affection. They also started an educational support programme for rural girls whose families could not afford college or higher studies after school.\n\nWith scholarships, hostel care, and encouragement, young women who once had to stop studying are completing college and stepping into independent careers.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Hill Charity founders and community",
+          "buttonLabel": "Explore our work",
+          "buttonHref": "/causes",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/child",
+      "title": "Child Development Centres",
+      "navLabel": "Child Development Centres",
+      "kind": "programme",
+      "description": "Learning, healthy meals, and encouragement for children in rural communities.",
+      "heroTitle": "Child Development Centres",
+      "heroSummary": "Learning, healthy meals, and encouragement for children in rural communities.",
+      "heroImage": "/media/legacy/img-img-about.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/child",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "Child development centres are opened in villages to help rural kids to develop themselves in education, sports, skill development. Evening tuition classes are taken for the below poverty line children to help them in their education followed by a healthy meal. These kids are provided with educational kits, arts training, spoken English training and counselling. Each child development centre concentrates on each child’s development travelling along with them through schooling and college supporting each kid’s uniqueness and helping them to be a successful person and as an inspiration to many in the development of the society.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Child Development Centres",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=child",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/childrens-home-in-tuticorin",
+      "title": "Childrens Home in Tuticorin",
+      "navLabel": "Childrens Home in Tuticorin",
+      "kind": "page",
+      "description": "Residential children's home in Tuticorin providing abandoned and underprivileged girl children with safe housing, nutritious food, and formal schooling.",
+      "heroTitle": "Childrens Home in Tuticorin",
+      "heroSummary": "Shelter, education, and care for women, children, and elders in Tuticorin.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/childrens-home-in-tuticorin",
+      "sections": [
+        {
+          "id": "story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "A community built on care",
+          "text": "Hill Charity childrens home in tuticorin is a Home away from home for girl children who are deprived of their rights in this society and for girls considered a burden. Our childrens home in tuticorin provides them a home with affection. Children are sent to school and college. Children are motivated explore their hidden talents and are encouraged to develop them. Hill Charity Childrens home in tuticorin provide care and support till they are married and get settled in life. All the children are housed, clothed, fed, educated, and provided with school necessities such as supplies, uniforms, and transport fees. But, most importantly, they are given a family; they become family. Childrens home in tuticorin is the primary programme of the Hill Organisation for People Education (Hill Charity). We believe every child should be provided with all the basic things to enjoy a good life. We try to create a community of children who feel loved, nurtured and safe in our Childrens home in tuticorin",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Hill Charity founders and community",
+          "buttonLabel": "Explore our work",
+          "buttonHref": "/causes",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/contact",
+      "title": "Contact Us",
+      "navLabel": "Contact Us",
+      "kind": "contact",
+      "description": "Get in touch with Hill Charity offices in Thoothukudi and Tirunelveli. Find phone numbers, visiting addresses, email, and program enquiry support.",
+      "heroTitle": "Contact Us",
+      "heroSummary": "We would love to hear from you.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/contact",
+      "sections": [
+        {
+          "id": "form",
+          "type": "contact",
+          "eyebrow": "",
+          "title": "Let’s connect",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/corporate",
+      "title": "Corporate Partnership",
+      "navLabel": "Corporate Partnership",
+      "kind": "page",
+      "description": "Partner with Hill Charity for CSR initiatives in Tamil Nadu. Support accredited education, elderly welfare, skill development, and rural community projects.",
+      "heroTitle": "Corporate Partnership",
+      "heroSummary": "Build a thoughtful partnership that supports lasting community care.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/corporate",
+      "sections": [
+        {
+          "id": "form",
+          "type": "corporate",
+          "eyebrow": "",
+          "title": "Start a conversation",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/disaster",
+      "title": "Disaster Relief",
+      "navLabel": "Disaster Relief",
+      "kind": "programme",
+      "description": "Relief supplies and volunteer support for communities affected by natural disasters.",
+      "heroTitle": "Disaster Relief",
+      "heroSummary": "Relief supplies and volunteer support for communities affected by natural disasters.",
+      "heroImage": "/media/legacy/img-img-cause6.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/disaster",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "Through our disaster relief programme, our volunteers help families and neighbourhoods affected by floods, cyclones, and natural calamities across Tamil Nadu.\n\nWe collect and distribute food packets, drinking water, dry rations, clothing, and household essentials directly to affected families.",
+          "image": "/media/legacy/img-img-cause6.png",
+          "imageAlt": "Disaster Relief",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=disaster",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/donate",
+      "title": "Make a difference",
+      "navLabel": "Make a difference",
+      "kind": "donate",
+      "description": "Donate online to Hill Charity in Tamil Nadu. Sponsor orphan meals, child schooling, elderly medical care, or make a general donation by UPI or bank transfer.",
+      "heroTitle": "Make a difference",
+      "heroSummary": "Help provide food, shelter, education, and care for children and elderly women.",
+      "heroImage": "/media/legacy/img-img-slider2.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/donate",
+      "sections": [
+        {
+          "id": "donate",
+          "type": "donation",
+          "eyebrow": "",
+          "title": "Your kindness goes a long way",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "sponsorship",
+          "type": "text",
+          "eyebrow": "",
+          "title": "Sponsorship options",
+          "text": "Sponsor food for 100 people\nBreakfast: ₹3,500 · Lunch: ₹4,500 · Dinner: ₹3,500\nFull-day food: ₹11,500\n\nSponsor a girl child: ₹1,000 per month\nSponsor an elderly woman: ₹2,500 per month\n\nPlease contact our team to confirm current sponsorship arrangements.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "other-giving",
+          "type": "links",
+          "eyebrow": "",
+          "title": "Other ways to support",
+          "text": "For bank transfers or international donations, contact our team to confirm the current arrangements.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": [
+            {
+              "label": "Contact Hill Charity",
+              "href": "/contact"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/events",
+      "title": "Moments that bring us together",
+      "navLabel": "Moments that bring us together",
+      "kind": "page",
+      "description": "Upcoming and past community events by Hill Charity in Thoothukudi, including child sports days, festival celebrations, health camps, and volunteer drives.",
+      "heroTitle": "Moments that bring us together",
+      "heroSummary": "A glimpse of the people, places, and moments at the heart of our work.",
+      "heroImage": "/media/legacy/img-img-about.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/events",
+      "sections": [
+        {
+          "id": "gallery",
+          "type": "gallery",
+          "eyebrow": "",
+          "title": "From our events",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [
+            {
+              "src": "/media/legacy/img-img-event2.jpg",
+              "alt": "Christmas Celebration",
+              "caption": "Christmas Celebration"
+            },
+            {
+              "src": "/media/legacy/img-img-event3.jpg",
+              "alt": "Clean India",
+              "caption": "Clean India"
+            },
+            {
+              "src": "/media/legacy/img-img-event4.jpg",
+              "alt": "Independenceday Celebration",
+              "caption": "Independenceday Celebration"
+            },
+            {
+              "src": "/media/legacy/img-img-event6.jpg",
+              "alt": "Yoga Day",
+              "caption": "Yoga Day"
+            },
+            {
+              "src": "/media/legacy/img-img-event7.jpg",
+              "alt": "Trashion Fashion Show - 2019",
+              "caption": "Trashion Fashion Show - 2019"
+            },
+            {
+              "src": "/media/legacy/img-img-event8.jpg",
+              "alt": "Trashion Fashion Show - 2019",
+              "caption": "Trashion Fashion Show - 2019"
+            },
+            {
+              "src": "/media/legacy/img-img-event9.jpg",
+              "alt": "Trashion Fashion Show - 2019",
+              "caption": "Trashion Fashion Show - 2019"
+            },
+            {
+              "src": "/media/legacy/img-img-event10.jpg",
+              "alt": "Trashion Fashion Show - 2019",
+              "caption": "Trashion Fashion Show - 2019"
+            },
+            {
+              "src": "/media/legacy/img-events-e5.jpg",
+              "alt": "Hill Organisation",
+              "caption": "Hill Organisation"
+            },
+            {
+              "src": "/media/legacy/img-events-e6.jpg",
+              "alt": "Hill Organisation",
+              "caption": "Hill Organisation"
+            },
+            {
+              "src": "/media/legacy/img-events-e7.jpg",
+              "alt": "Hill Organisation",
+              "caption": "Hill Organisation"
+            },
+            {
+              "src": "/media/legacy/img-events-e8.jpg",
+              "alt": "Hill Organisation",
+              "caption": "Hill Organisation"
+            },
+            {
+              "src": "/media/legacy/img-events-e9.jpg",
+              "alt": "Hill Organisation",
+              "caption": "Hill Organisation"
+            }
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/feed",
+      "title": "Feed the Hungry",
+      "navLabel": "Feed the Hungry",
+      "kind": "programme",
+      "description": "Connecting surplus food with people facing hunger in Tuticorin and Tirunelveli.",
+      "heroTitle": "Feed the Hungry",
+      "heroSummary": "Connecting surplus food with people facing hunger in Tuticorin and Tirunelveli.",
+      "heroImage": "/media/legacy/img-img-cause7.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/feed",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "Our Feed the Hungry programme collects fresh excess food from marriage halls, hotels, and community functions and distributes it to poor and hungry people in and around Tuticorin and Tirunelveli.\n\nVolunteers work quickly each day so good, freshly prepared meals reach people in need.",
+          "image": "/media/legacy/img-img-cause7.png",
+          "imageAlt": "Feed the Hungry",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=feed",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/gallery",
+      "title": "Life at Hill Charity",
+      "navLabel": "Life at Hill Charity",
+      "kind": "gallery",
+      "description": "Browse photos of daily life at Hill Charity in Tuticorin: children studying, elderly fellowship, skill training sessions, and community relief drives.",
+      "heroTitle": "Life at Hill Charity",
+      "heroSummary": "A glimpse of the people, places, and moments at the heart of our work.",
+      "heroImage": "/media/legacy/img-gallery-g9.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/gallery",
+      "sections": [
+        {
+          "id": "gallery",
+          "type": "gallery",
+          "eyebrow": "",
+          "title": "Our photo journal",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [
+            {
+              "src": "/media/legacy/img-gallery-g9.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g1.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g2.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g3.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g4.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g5.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g6.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g7.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g8.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g10.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g11.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g12.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g13.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g14.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g18.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g20.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g21.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g22.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g23.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g26.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g27.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g28.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g29.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g30.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g31.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g32.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g33.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g36.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g37.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g38.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g39.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g41.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g43.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g44.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g46.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g47.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g48.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g49.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g50.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g51.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g52.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g53.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g54.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g55.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g60.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g61.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g62.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g63.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g64.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g65.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-gallery-g66.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g1.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g2.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g3.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g4.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g5.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g6.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g7.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g8.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g9.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g10.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g11.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g12.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g13.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g14.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g15.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g16.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-g17.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal1.png",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal2.png",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal3.png",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal4.png",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal5.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal6.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal7.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal8.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal9.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal10.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal11.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal12.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal13.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal14.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal15.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal16.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal17.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal18.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal19.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal20.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal21.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal22.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal23.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            },
+            {
+              "src": "/media/legacy/img-img-gal24.jpg",
+              "alt": "Community care and activities at Hill Charity",
+              "caption": ""
+            }
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/individual",
+      "title": "Individual Support",
+      "navLabel": "Individual Support",
+      "kind": "page",
+      "description": "Ways individuals can support Hill Charity: sponsor a child's annual education, fund festive meals, donate books, or visit our centres in Thoothukudi.",
+      "heroTitle": "Individual Support",
+      "heroSummary": "Make an immediate personal impact through meal sponsorships, educational kits, and care packages.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/individual",
+      "sections": [
+        {
+          "id": "individual",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Find your way to give",
+          "text": "You can support our children's home and elder care centre by sponsoring daily meals, a child's education, or monthly care.\n\nMany supporters also celebrate birthdays, anniversaries, or family memorials by sharing meals and treats with the children and elderly women in Tuticorin.",
+          "image": "/media/legacy/img-img-home.png",
+          "imageAlt": "Hill Charity educational support",
+          "buttonLabel": "Donate now",
+          "buttonHref": "/donate",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/hill-charity-in-tuticorn",
+      "title": "Hill Charity in Tuticorin",
+      "navLabel": "Hill Charity in Tuticorin",
+      "kind": "page",
+      "description": "Hill Charity community initiatives in Thoothukudi: delivering shelter, nutrition, healthcare, and educational empowerment to vulnerable groups.",
+      "heroTitle": "Hill Charity in Tuticorin",
+      "heroSummary": "Shelter, education, and care for women, children, and elders in Tuticorin.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/hill-charity-in-tuticorn",
+      "sections": [
+        {
+          "id": "story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "A community built on care",
+          "text": "Hill Charity (Nesakarangal Minority Educational & Charitable Trust) is a registered charitable organisation in Thoothukudi working for the upliftment of women, children, and senior citizens in southern Tamil Nadu.\n\nGuided by our motto \"Sprout, Blossom and Yield,\" we run a children's home for abandoned girls, a home for elderly women, vocational skill training, and rural child development centres so women and children have the support to build a better life. Our social service work in Thoothukudi received the Vishwa Jyoti Award in 2014.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Hill Charity founders and community",
+          "buttonLabel": "Explore our work",
+          "buttonHref": "/causes",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "registration",
+          "type": "text",
+          "eyebrow": "",
+          "title": "Registration",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [
+            {
+              "src": "/media/legacy/img-register.gif",
+              "alt": "Organisation registration document",
+              "caption": ""
+            }
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/news",
+      "title": "Newsletters",
+      "navLabel": "Newsletters",
+      "kind": "page",
+      "description": "Read newsletters and project updates from Hill Charity detailing beneficiary milestones, infrastructure improvements, and field activities in South India.",
+      "heroTitle": "Newsletters",
+      "heroSummary": "Stay connected with Hill Charity.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/news",
+      "sections": [
+        {
+          "id": "resources",
+          "type": "reports",
+          "eyebrow": "",
+          "title": "Get in touch",
+          "text": "Contact our team for the latest newsletters and updates.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "Contact our team",
+          "buttonHref": "/contact",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/old-age-home-in-tuticorin",
+      "title": "Old Age Home in Tuticorin",
+      "navLabel": "Old Age Home in Tuticorin",
+      "kind": "page",
+      "description": "Caring old age home in Tuticorin offering destitute and elderly women shelter, wholesome vegetarian food, routine healthcare, and loving companionship.",
+      "heroTitle": "Old Age Home in Tuticorin",
+      "heroSummary": "Shelter, education, and care for women, children, and elders in Tuticorin.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/old-age-home-in-tuticorin",
+      "sections": [
+        {
+          "id": "story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "A community built on care",
+          "text": "The aim of our Old Age Home in Tuticorin is to feed, shelter, clothe, counsel, and medicate abandoned elderly women in rural and urban areas, and to give them a respectful burial when no relatives come forward.\n\nOur home is a warm long-term residential family caring for around 40 senior women who were neglected or left without support. Each resident receives daily meals, clothes, medicines, geriatric care, and personal attention in a homely atmosphere.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Hill Charity founders and community",
+          "buttonLabel": "Explore our work",
+          "buttonHref": "/causes",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/orphanage-home-in-tuticorin",
+      "title": "Orphanage Home in Tuticorin",
+      "navLabel": "Orphanage Home in Tuticorin",
+      "kind": "page",
+      "description": "Supportive orphanage home in Tuticorin nurturing orphaned and vulnerable girls with secure shelter, holistic education, and healthcare.",
+      "heroTitle": "Orphanage Home in Tuticorin",
+      "heroSummary": "Shelter, education, and care for women, children, and elders in Tuticorin.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/orphanage-home-in-tuticorin",
+      "sections": [
+        {
+          "id": "story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "A community built on care",
+          "text": "Hill Charity's children's home in Tuticorin works for the upliftment of orphaned, abandoned, and underprivileged girl children in rural areas of southern Tamil Nadu.\n\nRather than leaving children to struggle on the streets, we welcome them early into a safe home away from home. Girls are given shelter, food, school and college education, uniforms, books, and encouragement to develop their skills in sports and arts until they are settled in life.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Hill Charity founders and community",
+          "buttonLabel": "Explore our work",
+          "buttonHref": "/causes",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/press",
+      "title": "Press & Media",
+      "navLabel": "Press & Media",
+      "kind": "page",
+      "description": "Media coverage, press releases, and newspaper features highlighting Hill Charity's community contributions, disaster response, and child protection.",
+      "heroTitle": "Press & Media",
+      "heroSummary": "Enquiries and information about our work.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/press",
+      "sections": [
+        {
+          "id": "resources",
+          "type": "reports",
+          "eyebrow": "",
+          "title": "Get in touch",
+          "text": "Contact our team for press information and media enquiries.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "Contact our team",
+          "buttonHref": "/contact",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/volunteer",
+      "title": "Give your time. Share your care.",
+      "navLabel": "Give your time. Share your care.",
+      "kind": "page",
+      "description": "Volunteer with Hill Charity in Thoothukudi or Tirunelveli. Teach evening tuition, mentor children, assist senior citizens, or help with relief operations.",
+      "heroTitle": "Give your time. Share your care.",
+      "heroSummary": "Bring your skills, your time, and your compassion to our community.",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/volunteer",
+      "sections": [
+        {
+          "id": "form",
+          "type": "volunteer",
+          "eyebrow": "",
+          "title": "Volunteer with us",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/women",
+      "title": "Women Empowerment",
+      "navLabel": "Women Empowerment",
+      "kind": "programme",
+      "description": "Skills, education, and opportunities for women to build independent futures.",
+      "heroTitle": "Women Empowerment",
+      "heroSummary": "Skills, education, and opportunities for women to build independent futures.",
+      "heroImage": "/media/legacy/img-img-about.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "OUR WORK",
+      "eventDate": "",
+      "sourceUrl": "https://hillcharity.com/women",
+      "sections": [
+        {
+          "id": "programme-story",
+          "type": "split",
+          "eyebrow": "",
+          "title": "Care that makes a difference",
+          "text": "With a greater vision to be a change in the lives of many women and children, women empowerment programs are held in rural villages to bring out the skills in them to become a challenging entrepreneurs. Vocational trainings are given for rural women and women are also encouraged to continue their education.",
+          "image": "/media/legacy/img-img-about.png",
+          "imageAlt": "Women Empowerment",
+          "buttonLabel": "Support this programme",
+          "buttonHref": "/donate?programme=women",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/impact",
+      "title": "Care, in everyday life.",
+      "navLabel": "Care, in everyday life.",
+      "kind": "page",
+      "description": "Discover the work behind our programmes.",
+      "heroTitle": "Care, in everyday life.",
+      "heroSummary": "Discover the work behind our programmes.",
+      "heroImage": "/media/legacy/img-img-cause3.png",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "",
+      "sections": [
+        {
+          "id": "impact",
+          "type": "text",
+          "eyebrow": "",
+          "title": "What your support makes possible",
+          "text": "A safe home for children. Care and companionship for elderly women. Educational support in rural communities. Skills and opportunities for women.\n\nExplore our programmes to learn how Hill Charity supports people across Tamil Nadu.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        },
+        {
+          "id": "programmes",
+          "type": "programmes",
+          "eyebrow": "",
+          "title": "Our areas of care",
+          "text": "",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy",
+      "navLabel": "Privacy",
+      "kind": "page",
+      "description": "Hill Charity website privacy policy: how we protect donor personal information, handle secure transactions, and safeguard user confidentiality.",
+      "heroTitle": "Privacy",
+      "heroSummary": "",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "",
+      "sections": [
+        {
+          "id": "policy",
+          "type": "text",
+          "eyebrow": "",
+          "title": "Privacy",
+          "text": "We collect the information you provide when making an enquiry, applying to volunteer, or donating. We use it to respond to you, manage your request, and maintain donation records. Payment details are processed by the payment provider.\n\nWe do not publish donor contact details or volunteer applications. Contact Hill Charity to ask about your information. Essential administrator cookies are used only for signed-in editing.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of use",
+      "navLabel": "Terms of use",
+      "kind": "page",
+      "description": "Terms and conditions for using the Hill Charity website, donating online, and engaging with our educational, residential, and relief initiatives.",
+      "heroTitle": "Terms of use",
+      "heroSummary": "",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "",
+      "sections": [
+        {
+          "id": "policy",
+          "type": "text",
+          "eyebrow": "",
+          "title": "Terms of use",
+          "text": "This website provides information about Hill Charity and ways to support its work. Please contact our team to confirm current programme arrangements and sponsorship options.\n\nPhotographs and content may not be reused without permission.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/refund-policy",
+      "title": "Donation enquiries & refunds",
+      "navLabel": "Donation enquiries & refunds",
+      "kind": "page",
+      "description": "Hill Charity donation enquiry and refund policy: transparent guidelines on payment verification, transaction queries, and dispute resolution.",
+      "heroTitle": "Donation enquiries & refunds",
+      "heroSummary": "",
+      "heroImage": "/media/legacy/img-img-slider8.jpg",
+      "heroAlt": "Hill Charity community in Tamil Nadu",
+      "eyebrow": "HILL CHARITY",
+      "eventDate": "",
+      "sourceUrl": "",
+      "sections": [
+        {
+          "id": "policy",
+          "type": "text",
+          "eyebrow": "",
+          "title": "Donation enquiries & refunds",
+          "text": "If you have a question about a donation, contact Hill Charity with your payment reference, donation date, and amount. Please do not send full card or bank credentials.\n\nRefund requests are reviewed by the organisation. Contact our team for the applicable terms before donating.",
+          "image": "",
+          "imageAlt": "",
+          "buttonLabel": "",
+          "buttonHref": "",
+          "images": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "path": "/alumni",
+      "title": "Alumni & Success Stories",
+      "navLabel": "Alumni",
+      "kind": "page",
+      "description": "Meet past students and young achievers supported by Hill Charity who have completed their education and built meaningful careers.",
+      "heroTitle": "Our Alumni & Success Stories",
+      "heroSummary": "Real journeys of children and young adults nurtured with care and education at Hill Charity, now building successful careers and giving back to society.",
+      "heroImage": "/media/legacy/img-gallery-g18.jpg",
+      "heroAlt": "Hill Charity students and graduates together",
+      "eyebrow": "PROOF OF IMPACT",
+      "eventDate": "",
+      "sourceUrl": "",
+      "sections": [],
+      "hidden": false
+    }
+  ],
+  "media": [
+    {
+      "src": "/media/legacy/img-banner-1.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-banner-1.jpg",
+      "source": "https://hillcharity.com/img/banner/1.jpg"
+    },
+    {
+      "src": "/media/legacy/img-banner-10.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-banner-10.jpg",
+      "source": "https://hillcharity.com/img/banner/10.jpg"
+    },
+    {
+      "src": "/media/legacy/img-banner-12.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-banner-12.jpg",
+      "source": "https://hillcharity.com/img/banner/12.jpg"
+    },
+    {
+      "src": "/media/legacy/img-banner-4.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-banner-4.jpg",
+      "source": "https://hillcharity.com/img/banner/4.jpg"
+    },
+    {
+      "src": "/media/legacy/img-banner-9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-banner-9.jpg",
+      "source": "https://hillcharity.com/img/banner/9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-close.gif",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-close.gif",
+      "source": "https://hillcharity.com/img/close.gif"
+    },
+    {
+      "src": "/media/legacy/img-events-e5.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-events-e5.jpg",
+      "source": "https://hillcharity.com/img/events/e5.jpg"
+    },
+    {
+      "src": "/media/legacy/img-events-e6.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-events-e6.jpg",
+      "source": "https://hillcharity.com/img/events/e6.jpg"
+    },
+    {
+      "src": "/media/legacy/img-events-e7.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-events-e7.jpg",
+      "source": "https://hillcharity.com/img/events/e7.jpg"
+    },
+    {
+      "src": "/media/legacy/img-events-e8.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-events-e8.jpg",
+      "source": "https://hillcharity.com/img/events/e8.jpg"
+    },
+    {
+      "src": "/media/legacy/img-events-e9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-events-e9.jpg",
+      "source": "https://hillcharity.com/img/events/e9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g1.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g1.jpg",
+      "source": "https://hillcharity.com/img/gallery/g1.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g10.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g10.jpg",
+      "source": "https://hillcharity.com/img/gallery/g10.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g11.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g11.jpg",
+      "source": "https://hillcharity.com/img/gallery/g11.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g12.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g12.jpg",
+      "source": "https://hillcharity.com/img/gallery/g12.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g13.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g13.jpg",
+      "source": "https://hillcharity.com/img/gallery/g13.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g14.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g14.jpg",
+      "source": "https://hillcharity.com/img/gallery/g14.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g18.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g18.jpg",
+      "source": "https://hillcharity.com/img/gallery/g18.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g2.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g2.jpg",
+      "source": "https://hillcharity.com/img/gallery/g2.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g20.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g20.jpg",
+      "source": "https://hillcharity.com/img/gallery/g20.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g21.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g21.jpg",
+      "source": "https://hillcharity.com/img/gallery/g21.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g22.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g22.jpg",
+      "source": "https://hillcharity.com/img/gallery/g22.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g23.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g23.jpg",
+      "source": "https://hillcharity.com/img/gallery/g23.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g26.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g26.jpg",
+      "source": "https://hillcharity.com/img/gallery/g26.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g27.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g27.jpg",
+      "source": "https://hillcharity.com/img/gallery/g27.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g28.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g28.jpg",
+      "source": "https://hillcharity.com/img/gallery/g28.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g29.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g29.jpg",
+      "source": "https://hillcharity.com/img/gallery/g29.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g3.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g3.jpg",
+      "source": "https://hillcharity.com/img/gallery/g3.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g30.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g30.jpg",
+      "source": "https://hillcharity.com/img/gallery/g30.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g31.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g31.jpg",
+      "source": "https://hillcharity.com/img/gallery/g31.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g32.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g32.jpg",
+      "source": "https://hillcharity.com/img/gallery/g32.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g33.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g33.jpg",
+      "source": "https://hillcharity.com/img/gallery/g33.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g36.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g36.jpg",
+      "source": "https://hillcharity.com/img/gallery/g36.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g37.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g37.jpg",
+      "source": "https://hillcharity.com/img/gallery/g37.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g38.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g38.jpg",
+      "source": "https://hillcharity.com/img/gallery/g38.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g39.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g39.jpg",
+      "source": "https://hillcharity.com/img/gallery/g39.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g4.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g4.jpg",
+      "source": "https://hillcharity.com/img/gallery/g4.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g41.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g41.jpg",
+      "source": "https://hillcharity.com/img/gallery/g41.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g43.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g43.jpg",
+      "source": "https://hillcharity.com/img/gallery/g43.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g44.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g44.jpg",
+      "source": "https://hillcharity.com/img/gallery/g44.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g46.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g46.jpg",
+      "source": "https://hillcharity.com/img/gallery/g46.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g47.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g47.jpg",
+      "source": "https://hillcharity.com/img/gallery/g47.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g48.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g48.jpg",
+      "source": "https://hillcharity.com/img/gallery/g48.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g49.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g49.jpg",
+      "source": "https://hillcharity.com/img/gallery/g49.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g5.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g5.jpg",
+      "source": "https://hillcharity.com/img/gallery/g5.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g50.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g50.jpg",
+      "source": "https://hillcharity.com/img/gallery/g50.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g51.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g51.jpg",
+      "source": "https://hillcharity.com/img/gallery/g51.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g52.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g52.jpg",
+      "source": "https://hillcharity.com/img/gallery/g52.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g53.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g53.jpg",
+      "source": "https://hillcharity.com/img/gallery/g53.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g54.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g54.jpg",
+      "source": "https://hillcharity.com/img/gallery/g54.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g55.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g55.jpg",
+      "source": "https://hillcharity.com/img/gallery/g55.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g6.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g6.jpg",
+      "source": "https://hillcharity.com/img/gallery/g6.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g60.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g60.jpg",
+      "source": "https://hillcharity.com/img/gallery/g60.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g61.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g61.jpg",
+      "source": "https://hillcharity.com/img/gallery/g61.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g62.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g62.jpg",
+      "source": "https://hillcharity.com/img/gallery/g62.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g63.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g63.jpg",
+      "source": "https://hillcharity.com/img/gallery/g63.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g64.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g64.jpg",
+      "source": "https://hillcharity.com/img/gallery/g64.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g65.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g65.jpg",
+      "source": "https://hillcharity.com/img/gallery/g65.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g66.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g66.jpg",
+      "source": "https://hillcharity.com/img/gallery/g66.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g7.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g7.jpg",
+      "source": "https://hillcharity.com/img/gallery/g7.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g8.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g8.jpg",
+      "source": "https://hillcharity.com/img/gallery/g8.jpg"
+    },
+    {
+      "src": "/media/legacy/img-gallery-g9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-gallery-g9.jpg",
+      "source": "https://hillcharity.com/img/gallery/g9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-about.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-about.png",
+      "source": "https://hillcharity.com/img/img/about.png"
+    },
+    {
+      "src": "/media/legacy/img-img-cause3.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-cause3.png",
+      "source": "https://hillcharity.com/img/img/cause3.png"
+    },
+    {
+      "src": "/media/legacy/img-img-cause4.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-cause4.png",
+      "source": "https://hillcharity.com/img/img/cause4.png"
+    },
+    {
+      "src": "/media/legacy/img-img-cause5.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-cause5.png",
+      "source": "https://hillcharity.com/img/img/cause5.png"
+    },
+    {
+      "src": "/media/legacy/img-img-cause6.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-cause6.png",
+      "source": "https://hillcharity.com/img/img/cause6.png"
+    },
+    {
+      "src": "/media/legacy/img-img-cause7.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-cause7.png",
+      "source": "https://hillcharity.com/img/img/cause7.png"
+    },
+    {
+      "src": "/media/legacy/img-img-event10.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event10.jpg",
+      "source": "https://hillcharity.com/img/img/event10.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event2.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event2.jpg",
+      "source": "https://hillcharity.com/img/img/event2.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event3.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event3.jpg",
+      "source": "https://hillcharity.com/img/img/event3.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event4.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event4.jpg",
+      "source": "https://hillcharity.com/img/img/event4.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event6.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event6.jpg",
+      "source": "https://hillcharity.com/img/img/event6.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event7.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event7.jpg",
+      "source": "https://hillcharity.com/img/img/event7.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event8.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event8.jpg",
+      "source": "https://hillcharity.com/img/img/event8.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-event9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-event9.jpg",
+      "source": "https://hillcharity.com/img/img/event9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g1.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g1.jpg",
+      "source": "https://hillcharity.com/img/img/g1.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g10.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g10.jpg",
+      "source": "https://hillcharity.com/img/img/g10.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g11.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g11.jpg",
+      "source": "https://hillcharity.com/img/img/g11.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g12.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g12.jpg",
+      "source": "https://hillcharity.com/img/img/g12.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g13.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g13.jpg",
+      "source": "https://hillcharity.com/img/img/g13.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g14.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g14.jpg",
+      "source": "https://hillcharity.com/img/img/g14.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g15.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g15.jpg",
+      "source": "https://hillcharity.com/img/img/g15.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g16.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g16.jpg",
+      "source": "https://hillcharity.com/img/img/g16.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g17.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g17.jpg",
+      "source": "https://hillcharity.com/img/img/g17.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g2.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g2.jpg",
+      "source": "https://hillcharity.com/img/img/g2.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g3.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g3.jpg",
+      "source": "https://hillcharity.com/img/img/g3.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g4.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g4.jpg",
+      "source": "https://hillcharity.com/img/img/g4.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g5.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g5.jpg",
+      "source": "https://hillcharity.com/img/img/g5.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g6.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g6.jpg",
+      "source": "https://hillcharity.com/img/img/g6.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g7.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g7.jpg",
+      "source": "https://hillcharity.com/img/img/g7.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g8.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g8.jpg",
+      "source": "https://hillcharity.com/img/img/g8.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-g9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-g9.jpg",
+      "source": "https://hillcharity.com/img/img/g9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal1.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal1.png",
+      "source": "https://hillcharity.com/img/img/gal1.png"
+    },
+    {
+      "src": "/media/legacy/img-img-gal10.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal10.jpg",
+      "source": "https://hillcharity.com/img/img/gal10.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal11.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal11.jpg",
+      "source": "https://hillcharity.com/img/img/gal11.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal12.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal12.jpg",
+      "source": "https://hillcharity.com/img/img/gal12.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal13.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal13.jpg",
+      "source": "https://hillcharity.com/img/img/gal13.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal14.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal14.jpg",
+      "source": "https://hillcharity.com/img/img/gal14.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal15.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal15.jpg",
+      "source": "https://hillcharity.com/img/img/gal15.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal16.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal16.jpg",
+      "source": "https://hillcharity.com/img/img/gal16.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal17.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal17.jpg",
+      "source": "https://hillcharity.com/img/img/gal17.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal18.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal18.jpg",
+      "source": "https://hillcharity.com/img/img/gal18.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal19.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal19.jpg",
+      "source": "https://hillcharity.com/img/img/gal19.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal2.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal2.png",
+      "source": "https://hillcharity.com/img/img/gal2.png"
+    },
+    {
+      "src": "/media/legacy/img-img-gal20.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal20.jpg",
+      "source": "https://hillcharity.com/img/img/gal20.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal21.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal21.jpg",
+      "source": "https://hillcharity.com/img/img/gal21.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal22.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal22.jpg",
+      "source": "https://hillcharity.com/img/img/gal22.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal23.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal23.jpg",
+      "source": "https://hillcharity.com/img/img/gal23.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal24.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal24.jpg",
+      "source": "https://hillcharity.com/img/img/gal24.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal3.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal3.png",
+      "source": "https://hillcharity.com/img/img/gal3.png"
+    },
+    {
+      "src": "/media/legacy/img-img-gal4.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal4.png",
+      "source": "https://hillcharity.com/img/img/gal4.png"
+    },
+    {
+      "src": "/media/legacy/img-img-gal5.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal5.jpg",
+      "source": "https://hillcharity.com/img/img/gal5.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal6.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal6.jpg",
+      "source": "https://hillcharity.com/img/img/gal6.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal7.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal7.jpg",
+      "source": "https://hillcharity.com/img/img/gal7.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal8.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal8.jpg",
+      "source": "https://hillcharity.com/img/img/gal8.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-gal9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-gal9.jpg",
+      "source": "https://hillcharity.com/img/img/gal9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-home.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-home.png",
+      "source": "https://hillcharity.com/img/img/home.png"
+    },
+    {
+      "src": "/media/legacy/img-img-slider1.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider1.png",
+      "source": "https://hillcharity.com/img/img/slider1.png"
+    },
+    {
+      "src": "/media/legacy/img-img-slider2.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider2.png",
+      "source": "https://hillcharity.com/img/img/slider2.png"
+    },
+    {
+      "src": "/media/legacy/img-img-slider3.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider3.png",
+      "source": "https://hillcharity.com/img/img/slider3.png"
+    },
+    {
+      "src": "/media/legacy/img-img-slider6.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider6.jpg",
+      "source": "https://hillcharity.com/img/img/slider6.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-slider7.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider7.jpg",
+      "source": "https://hillcharity.com/img/img/slider7.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-slider8.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider8.jpg",
+      "source": "https://hillcharity.com/img/img/slider8.jpg"
+    },
+    {
+      "src": "/media/legacy/img-img-slider9.jpg",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-img-slider9.jpg",
+      "source": "https://hillcharity.com/img/img/slider9.jpg"
+    },
+    {
+      "src": "/media/legacy/img-logo-logo.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-logo-logo.png",
+      "source": "https://hillcharity.com/img/logo/logo.png"
+    },
+    {
+      "src": "/media/legacy/img-register.gif",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-register.gif",
+      "source": "https://hillcharity.com/img/register.gif"
+    },
+    {
+      "src": "/media/legacy/img-whatsapp.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "img-whatsapp.png",
+      "source": "https://hillcharity.com/img/whatsapp.png"
+    },
+    {
+      "src": "/media/legacy/lib-nivo-slider-img-arrows.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "lib-nivo-slider-img-arrows.png",
+      "source": "https://hillcharity.com/lib/nivo-slider/img/arrows.png"
+    },
+    {
+      "src": "/media/legacy/lib-nivo-slider-img-bullets.png",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "lib-nivo-slider-img-bullets.png",
+      "source": "https://hillcharity.com/lib/nivo-slider/img/bullets.png"
+    },
+    {
+      "src": "/media/legacy/lib-nivo-slider-img-loading.gif",
+      "alt": "Hill Charity community activities",
+      "caption": "",
+      "name": "lib-nivo-slider-img-loading.gif",
+      "source": "https://hillcharity.com/lib/nivo-slider/img/loading.gif"
+    }
+  ]
+}

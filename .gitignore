@@ -1,0 +1,36 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.local/
+tmp/
+test-results/
+public/media/uploads/
+*.tsbuildinfo
+
+# Generated declarations, reports, screenshots, and caches
+next-env.d.ts
+output/
+docs/screenshots/
+coverage/
+playwright-report/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Database exports and private credential/certificate files
+*.dump
+*.sql.gz
+*.pem
+*.key
+
+# Local project instructions
+
+/plan.md
+# Private deployment artifacts
+/release/
+/hill-charity-hosting.zip
+
+.preview/

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Hill Charity</title>
+  <rect width="64" height="64" rx="12" fill="#0b2545"/>
+  <path d="M7 44 25 20l8 10L44 13l14 31H7Z" fill="#fff"/>
+  <path d="m25 20 8 10-5-2-3 5-4-7Zm19-7 7 16-7-6-5 5Z" fill="#72b2eb"/>
+  <path d="M6 48c16 8 34-9 52-3v7C40 46 23 62 6 54Z" fill="#72b2eb"/>
+</svg>

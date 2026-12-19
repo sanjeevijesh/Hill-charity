@@ -1,0 +1,11 @@
+import {databaseConnection} from '../lib/database-config.ts';
+import nextEnv from '@next/env';
+import pg from 'pg';
+import { readFileSync } from 'node:fs';
+nextEnv.loadEnvConfig(process.cwd());
+const p = new pg.Client({ ...databaseConnection(process.env.DATABASE_URL,process.env.DATABASE_SSL_CA) });
+await p.connect();
+const seed = readFileSync('data/seed.json', 'utf8');
+const r = await p.query('UPDATE site_content SET draft=$1,published=$1 WHERE id=1 AND version=1', [seed]);
+console.log(r.rowCount ? 'Unedited initial content refreshed.' : 'Existing edits preserved; seed was not applied.');
+await p.end();
