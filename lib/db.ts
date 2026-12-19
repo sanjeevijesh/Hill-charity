@@ -2,6 +2,7 @@ import { Pool } from 'pg';
 import { databaseConnection } from './database-config.ts';
 import type { Site, SiteEnvelope } from './model';
 import { prepareSite } from './site-content.ts';
+import seed from '../data/seed.json' with { type: 'json' };
 
 const globalDb = globalThis as unknown as { hillPool?: Pool; hillInit?: Promise<void> };
 function pool() {
@@ -26,6 +27,9 @@ export async function db() {
   return p;
 }
 export async function getSite(draft = false): Promise<SiteEnvelope> {
+  if (!draft && !process.env.DATABASE_URL) {
+    return { site: prepareSite(structuredClone(seed) as unknown as Site, false), version: 1, publishedAt: null };
+  }
   const p = await db();
   const { rows } = await p.query(`SELECT ${draft?'draft':'published'} AS content,version,published_at FROM site_content WHERE id=1`);
   return { site: prepareSite(rows[0].content as Site, draft), version: rows[0].version, publishedAt: rows[0].published_at?.toISOString() || null };
